@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Oscuro y sin barra de accion: evita el destello blanco al abrir el
+         panel en el visor, antes de que Compose dibuje el primer frame. -->
+    <style name="Theme.CasaConectada" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fondo_pantalla</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Unico color en XML: el fondo de ventana, para que la pantalla ya este
+         oscura antes del primer frame de Compose. El resto de la paleta vive en
+         ui/theme/Color.kt. -->
+    <color name="fondo_pantalla">#FF0A0A0A</color>
+</resources>
