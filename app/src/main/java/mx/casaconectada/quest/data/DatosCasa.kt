@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/modelos-datos
+ * Modelos de datos y estado de la casa
+ */
 package mx.casaconectada.quest.data
 
 /**
