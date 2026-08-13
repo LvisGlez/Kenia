@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/escenas
+ * Escenas rapidas con confirmacion visual
+ */
 package mx.casaconectada.quest.ui.components
 
 import androidx.compose.animation.AnimatedVisibility
