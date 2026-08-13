@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/cuartos
+ * Listado de cuartos y detalle de dispositivos
+ */
 package mx.casaconectada.quest.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
