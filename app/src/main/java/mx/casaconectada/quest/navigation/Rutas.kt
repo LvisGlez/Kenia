@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/navegacion
+ * Sistema de navegacion entre pantallas circulares
+ */
 package mx.casaconectada.quest.navigation
 
 /**
