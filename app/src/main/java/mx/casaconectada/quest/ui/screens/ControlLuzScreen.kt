@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/control-luz
+ * Control de brillo y tono de la luz
+ */
 package mx.casaconectada.quest.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
