@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/termostato
+ * Dial de termostato con modos frio calor y auto
+ */
 package mx.casaconectada.quest.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
