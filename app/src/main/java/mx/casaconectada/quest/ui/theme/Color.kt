@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/setup-proyecto
+ * Configuracion inicial del proyecto y tema Wear OS
+ */
 package mx.casaconectada.quest.ui.theme
 
 import androidx.compose.ui.graphics.Color

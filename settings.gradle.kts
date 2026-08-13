@@ -1,3 +1,4 @@
+// Feature: feature/setup-proyecto - Configuracion inicial del proyecto y tema Wear OS
 pluginManagement {
     repositories {
         google {
