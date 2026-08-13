@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/escenas
+ * Escenas rapidas con confirmacion visual
+ */
 package mx.casaconectada.quest.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
