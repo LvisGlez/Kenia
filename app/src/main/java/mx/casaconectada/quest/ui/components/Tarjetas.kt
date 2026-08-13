@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/cuartos
+ * Listado de cuartos y detalle de dispositivos
+ */
 package mx.casaconectada.quest.ui.components
 
 import androidx.compose.animation.animateColorAsState
