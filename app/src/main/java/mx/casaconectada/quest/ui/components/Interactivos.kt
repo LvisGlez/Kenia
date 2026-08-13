@@ -1,3 +1,7 @@
+/**
+ * Feature: feature/inicio
+ * Pantalla de inicio con hora temperatura y accesos rapidos
+ */
 package mx.casaconectada.quest.ui.components
 
 import androidx.compose.animation.animateColorAsState
